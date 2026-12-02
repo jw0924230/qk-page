@@ -1,0 +1,1 @@
+import{_ as c}from"./Bd73xnep.js";import{_ as r}from"./DlAUqK2U.js";import{n as t,o as n}from"./DMu_8ETo.js";import"./Cfls30rP.js";const _={};function e(a,s){const o=c;return n(),t(o,{locale:"zh-TW"})}const l=r(_,[["render",e]]);export{l as default};
